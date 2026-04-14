@@ -1,332 +1,500 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Flower portfolio</title>
-    <!--link style css-->
+    <meta name="description" content="Blooming Bliss is a modern flower boutique offering premium bouquets, event floral styling, and same-day delivery.">
+    <meta name="theme-color" content="#fff6ef">
+    <title>Blooming Bliss | Premium Flower Boutique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="icon" href="./image/logo.png" type="image/png">
     <link rel="stylesheet" href="style.css">
-    <!--link font awesome cdn-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-<link rel="icon" href="./image/logo.png" type="image">
 </head>
-
 <body>
-    <!--Header Starts Here-->
-    <header>
-        <h1 class="logo">
-            <img src="image/logo.png" alt="">
-        </h1>
-        <nav>
-            <a href="#home">home</a>
-            <a href="#about">about</a>
-            <a href="#product">product</a>
-            <a href="#services">service</a>
-            <a href="#contactsec">contact</a>
-        </nav>
-    </header>
-    <!--Header Ends Here-->
+    <div class="page-shell">
+        <header class="site-header" id="top">
+            <a class="brand" href="#home" aria-label="Blooming Bliss home">
+                <img src="./image/logo.png" alt="Blooming Bliss logo">
+                <span>
+                    <strong>Blooming Bliss</strong>
+                    <small>Fresh flowers, designed with heart</small>
+                </span>
+            </a>
 
-    <!--Section part Starts-->
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-    <section class="home" id="home">
-        <div class="content">
-            <h2>fresh flower</h2>
-            <span>natural & beautiful flowers</span>
-            <p style="text-align: justify;">Flowers are nature's most delicate and beautiful creations, symbolizing
-                love, hope, joy, and new beginnings. With their vibrant colors, enchanting fragrances, and endless
-                varieties, flowers have the power to uplift moods, express emotions, and bring life to any space.
-                Whether it's a blooming rose, a graceful lily, or a cheerful daisy, each flower tells its own story and
-                adds a touch of magic to the world around us.</p>
-            <a href="./login/login.html" class="btn">shop now</a>
-        </div>
+            <nav class="site-nav" id="site-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#collection">Collection</a>
+                <a href="#services">Services</a>
+                <a href="#reviews">Reviews</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
 
-    </section>
-    <!--Section part Ends-->
+        <main>
+            <section class="hero-section" id="home">
+                <div class="hero-backdrop"></div>
+                <div class="hero-copy" data-reveal>
+                    <p class="eyebrow">Luxury floral studio</p>
+                    <h1>Flowers styled to feel unforgettable.</h1>
+                    <p class="hero-text">
+                        From romantic bouquets to event-ready floral installations, we create fresh arrangements that
+                        look premium, arrive on time, and make every moment feel more alive.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-secondary" href="#collection">Explore designs</a>
+                    </div>
+                    <div class="hero-highlights">
+                        <article>
+                            <strong data-counter="1200">0</strong>
+                            <span>Happy orders delivered</span>
+                        </article>
+                        <article>
+                            <strong data-counter="48">0</strong>
+                            <span>Signature bouquet styles</span>
+                        </article>
+                        <article>
+                            <strong data-counter="4">0</strong>
+                            <span>Hours for same-day prep</span>
+                        </article>
+                    </div>
+                </div>
 
+                <div class="hero-visual" data-reveal>
+                    <div class="hero-card hero-card-main">
+                        <img src="./image/photo10.jpg" alt="Fresh bouquet collection" fetchpriority="high">
+                    </div>
+                    <div class="hero-card hero-card-floating">
+                        <span>Season pick</span>
+                        <h2>Garden rose blend</h2>
+                        <p>Soft textures, warm blush tones, and premium wrapping for gifting.</p>
+                    </div>
+                </div>
+            </section>
 
-    <!-- about section starts  -->
+            <section class="trust-strip" aria-label="Highlights">
+                <div class="trust-item">
+                    <i class="fa-solid fa-truck-fast"></i>
+                    <span>Same-day city delivery</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-seedling"></i>
+                    <span>Fresh farm-picked flowers</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>Designed for gifting moments</span>
+                </div>
+                <div class="trust-item">
+                    <i class="fa-solid fa-shield-heart"></i>
+                    <span>Secure order experience</span>
+                </div>
+            </section>
 
-    <section class="about" id="about">
+            <section class="about-section section-block" id="about">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">About us</p>
+                    <h2>We design flowers that feel personal, polished, and ready to gift.</h2>
+                </div>
 
-        <h1 class="heading"> <span>about us</span></h1>
+                <div class="about-grid">
+                    <div class="about-video" data-reveal>
+                        <video autoplay muted loop playsinline>
+                            <source src="./woman.mp4" type="video/mp4">
+                        </video>
+                        <div class="about-badge">
+                            <span>Best seller</span>
+                            <strong>Handcrafted premium bouquets</strong>
+                        </div>
+                    </div>
 
-        <div class="row">
+                    <div class="about-copy" data-reveal>
+                        <h3>Why customers keep coming back</h3>
+                        <p>
+                            Every bouquet is arranged with carefully selected fresh blooms, wrapped beautifully, and
+                            prepared for gifting, events, or everyday joy. We focus on thoughtful color stories,
+                            reliable service, and floral designs that look elevated from the first glance.
+                        </p>
+                        <div class="about-points">
+                            <article>
+                                <i class="fa-solid fa-leaf"></i>
+                                <div>
+                                    <h4>Freshness first</h4>
+                                    <p>We source high-quality flowers and prepare them close to dispatch time.</p>
+                                </div>
+                            </article>
+                            <article>
+                                <i class="fa-solid fa-gift"></i>
+                                <div>
+                                    <h4>Gift-ready finishing</h4>
+                                    <p>Premium wraps, message cards, and neat presentation come standard.</p>
+                                </div>
+                            </article>
+                            <article>
+                                <i class="fa-solid fa-calendar-check"></i>
+                                <div>
+                                    <h4>Event support</h4>
+                                    <p>From birthdays to wedding decor, we help plan florals that match the mood.</p>
+                                </div>
+                            </article>
+                        </div>
+                       
+                    </div>
+                </div>
+            </section>
 
-            <div class="video">
+            <section class="collection-section section-block" id="collection">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">Our collection</p>
+                    <h2>Browse curated flowers for everyday gifting and standout occasions.</h2>
+                </div>
 
-                <video autoplay muted loop>
-                    <source src="woman.mp4" type="video/mp4">
-                </video>
+                <div class="collection-toolbar" data-reveal>
+                    <div class="filter-group" aria-label="Product filters">
+                        <button class="filter-btn active" type="button" data-filter="all">All</button>
+                        <button class="filter-btn" type="button" data-filter="romantic">Romantic</button>
+                        <button class="filter-btn" type="button" data-filter="classic">Classic</button>
+                        <button class="filter-btn" type="button" data-filter="occasion">Occasion</button>
+                    </div>
+                    
+                </div>
 
+                <div class="featured-grid">
+                    <article class="featured-card wide" data-reveal>
+                        <img src="./image/home-bg1.jpg" alt="Elegant bouquet display" loading="lazy">
+                        <div class="featured-card-copy">
+                            <p class="eyebrow">Signature edit</p>
+                            <h3>Petal couture collection</h3>
+                            <p>Soft romantic palettes and layered wrapping for premium gifting.</p>
+                        </div>
+                    </article>
+                    <article class="featured-card" data-reveal>
+                        <img src="./image/flower4.jpg" alt="Rose bouquet" loading="lazy">
+                        <div class="featured-card-copy">
+                            <p class="eyebrow">Top rated</p>
+                            <h3>Classic rose notes</h3>
+                            <p>A timeless bouquet with a modern presentation.</p>
+                        </div>
+                    </article>
+                    <article class="featured-card" data-reveal>
+                        <img src="./image/photo11.jpg" alt="Flower arrangement" loading="lazy">
+                        <div class="featured-card-copy">
+                            <p class="eyebrow">New arrival</p>
+                            <h3>Seasonal bloom mix</h3>
+                            <p>Fresh textures and color stories inspired by the season.</p>
+                        </div>
+                    </article>
+                </div>
 
-                <h3>best beautiful flowers</h3>
+                <div class="product-grid">
+                    <article class="product-card" data-category="classic" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/flower.jpg" data-title="Candytuft bouquet">
+                            <img src="./image/flower.jpg" alt="Candytuft bouquet" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Classic</span>
+                            <h3>Candytuft</h3>
+                            <p>Clean white blooms for calm, graceful gifting moments.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="romantic" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/img-1.png" data-title="Tulip bouquet">
+                            <img src="./image/img-1.png" alt="Tulip bouquet" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Romantic</span>
+                            <h3>Tulip</h3>
+                            <p>Soft petals and graceful stems for warm, heartfelt gifting.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="occasion" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/flower2.png" data-title="Lotus arrangement">
+                            <img src="./image/flower2.png" alt="Lotus arrangement" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Occasion</span>
+                            <h3>Lotus</h3>
+                            <p>Elegant styling for ceremonies, blessings, and meaningful decor.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="classic" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/flower3.jpg" data-title="Daisy bouquet">
+                            <img src="./image/flower3.jpg" alt="Daisy bouquet" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Classic</span>
+                            <h3>Daisy</h3>
+                            <p>Cheerful blooms that brighten desks, homes, and celebrations.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="romantic" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/flower4.jpg" data-title="Rose bouquet">
+                            <img src="./image/flower4.jpg" alt="Rose bouquet" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Romantic</span>
+                            <h3>Rose</h3>
+                            <p>Classic romance with premium wrapping and lush arrangement depth.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="occasion" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/flower5.jpg" data-title="Marigold arrangement">
+                            <img src="./image/flower5.jpg" alt="Marigold arrangement" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Occasion</span>
+                            <h3>Marigold</h3>
+                            <p>Bright ceremonial florals ideal for festive and cultural events.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="classic" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/flower6.jpg" data-title="Lily bouquet">
+                            <img src="./image/flower6.jpg" alt="Lily bouquet" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Classic</span>
+                            <h3>Lily</h3>
+                            <p>Fragrant stems and refined styling for elegant interior moments.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="romantic" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/flower7.jpg" data-title="Poppy bouquet">
+                            <img src="./image/flower7.jpg" alt="Poppy bouquet" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Romantic</span>
+                            <h3>Poppy</h3>
+                            <p>Playful color and soft volume for expressive bouquets.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="product-card" data-category="occasion" data-reveal>
+                        <button class="product-image-trigger" type="button" data-image="./image/flower8.jpg" data-title="Hydrangea bouquet">
+                            <img src="./image/flower8.jpg" alt="Hydrangea bouquet" loading="lazy">
+                        </button>
+                        <div class="product-content">
+                            <span class="product-tag">Occasion</span>
+                            <h3>Hydrangea</h3>
+                            <p>Full-bodied petals with a luxurious look for premium occasions.</p>
+                            <div class="product-meta">
+                                <strong>Rs 1,000</strong>
+                                <a href="#contact">Order now</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="services-section section-block" id="services">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">Services</p>
+                    <h2>More than a flower shop, we help shape the whole gifting experience.</h2>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card" data-reveal>
+                        <img src="./image/icon-1.png" alt="Delivery icon" loading="lazy">
+                        <h3>Fast delivery</h3>
+                        <p>Reliable delivery windows for homes, offices, and surprise gifting moments.</p>
+                    </article>
+                    <article class="service-card" data-reveal>
+                        <img src="./image/icon-2.png" alt="Return icon" loading="lazy">
+                        <h3>Freshness support</h3>
+                        <p>Helpful aftercare guidance so bouquets stay vibrant and beautiful for longer.</p>
+                    </article>
+                    <article class="service-card" data-reveal>
+                        <img src="./image/icon-3.png" alt="Gift offer icon" loading="lazy">
+                        <h3>Gift packaging</h3>
+                        <p>Message cards, finishing wraps, and add-ons to make each order feel complete.</p>
+                    </article>
+                    <article class="service-card" data-reveal>
+                        <img src="./image/icon-4.png" alt="Payment icon" loading="lazy">
+                        <h3>Secure checkout</h3>
+                        <p>Simple ordering paths that help customers buy confidently and quickly.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="reviews-section section-block" id="reviews">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">Testimonials</p>
+                    <h2>Kind words from customers who trusted us with meaningful moments.</h2>
+                </div>
+
+                <div class="review-stage" data-reveal>
+                    <article class="review-card active">
+                        <p>"Absolutely loved the flowers. They arrived fresh, elegant, and beautifully wrapped."</p>
+                        <strong>Aayusha R.</strong>
+                    </article>
+                    <article class="review-card">
+                        <p>"The service was quick and the bouquet looked even better in person than in the photos."</p>
+                        <strong>Nabin T.</strong>
+                    </article>
+                    <article class="review-card">
+                        <p>"I ordered for my mom's birthday and the arrangement made the whole celebration feel special."</p>
+                        <strong>Kritika M.</strong>
+                    </article>
+                </div>
+
+                <div class="review-dots" aria-label="Testimonial navigation">
+                    <button class="review-dot active" type="button" aria-label="Show first review"></button>
+                    <button class="review-dot" type="button" aria-label="Show second review"></button>
+                    <button class="review-dot" type="button" aria-label="Show third review"></button>
+                </div>
+            </section>
+
+            <section class="contact-section section-block" id="contact">
+                <div class="section-heading" data-reveal>
+                    <p class="eyebrow">Contact us</p>
+                    <h2>Tell us the occasion and we'll help you choose the right floral style.</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-panel map-panel" data-reveal>
+                        <div class="panel-top">
+                            <span class="panel-label">Visit us</span>
+                            <h3>Find our floral studio</h3>
+                        </div>
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114086.59784899883!2d87.18262568013988!3d26.673887531480307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ef6c66e80fbfa9%3A0x38094d1a7c974283!2sItahari%2C%20Nepal!5e0!3m2!1sen!2sjp!4v1753781781894!5m2!1sen!2sjp"
+                            style="border:0;"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Blooming Bliss location">
+                        </iframe>
+                    </div>
+
+                    <form class="contact-panel contact-form-panel" data-reveal data-contact-email="your@email.com" novalidate>
+                        <div class="panel-top">
+                            <span class="panel-label">Send a message</span>
+                            <h3>Request an order or ask for custom flowers</h3>
+                        </div>
+
+                        <div class="form-grid">
+                            <label>
+                                <span>Name</span>
+                                <input type="text" name="name" placeholder="Your name" required>
+                            </label>
+                            <label>
+                                <span>Email</span>
+                                <input type="email" name="email" placeholder="your@email.com" required>
+                            </label>
+                            <label>
+                                <span>Phone</span>
+                                <input type="tel" name="phone" placeholder="Phone number" required>
+                            </label>
+                            <label>
+                                <span>Occasion</span>
+                                <input type="text" name="occasion" placeholder="Birthday, wedding, surprise gift">
+                            </label>
+                            <label class="message-field">
+                                <span>Message</span>
+                                <textarea name="message" rows="5" placeholder="Tell us what kind of flowers you need" required></textarea>
+                            </label>
+                        </div>
+
+                        <div class="form-actions">
+                            <button class="btn btn-primary" type="submit">Send inquiry</button>
+                            <p class="form-status" aria-live="polite"></p>
+                        </div>
+                    </form>
+
+                    <aside class="contact-panel story-panel" data-reveal>
+                        <span class="panel-label">From the director</span>
+                        <div class="story-head">
+                            <img src="./image/logoCircle.png" alt="Director portrait badge" loading="lazy">
+                            <div>
+                                <h3>Designed with warmth</h3>
+                                <p>We believe every bouquet should feel thoughtful, expressive, and easy to send.</p>
+                            </div>
+                        </div>
+                        <p class="story-text">
+                            We are blooming with excitement to help customers celebrate birthdays, milestones, surprise
+                            gifts, and everyday joys with flowers that feel polished from the first look to the final
+                            handoff.
+                        </p>
+                        <ul class="story-list">
+                            <li>Custom bouquet guidance</li>
+                            <li>Event floral consultation</li>
+                            <li>Premium wrapping included</li>
+                        </ul>
+                    </aside>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div>
+                <strong>Blooming Bliss</strong>
+                <p>Modern floral gifting with fresh designs, thoughtful service, and deploy-ready simplicity.</p>
             </div>
-
-            <div class="content">
-                <h3>why choose us</h3>
-                <p style="text-align: justify;">
-                    At our flower shop, we believe that every bloom tells a story. That’s why we handpick only the
-                    freshest,
-                    highest-quality flowers to ensure beauty that lasts. With fast and reliable delivery, your floral
-                    gifts will
-                    always arrive on time and in perfect condition. Each arrangement is thoughtfully designed with care
-                    and creativity,
-                    making every bouquet feel truly special. We’re committed to your satisfaction and strive to make
-                    every experience with
-                    us delightful. Plus, we care for the planet too — using eco-friendly packaging and supporting local
-                    growers whenever possible.
-                    Choose us for flowers that speak from the heart.
-
-
-                </p>
-                <a href="./know/knowmore.html" class="btn">learn more</a>
+            <div class="footer-links">
+                <a href="#top" class="back-to-top">Back to top</a>
+                
+                
             </div>
-
-        </div>
-
-    </section>
-
-    <!-- about section ends -->
-
-    <!-- product part start here -->
-
-    <section class="product-section" id="product">
-        <h2 class="heading"> <span>Our Products</span></h2>
-        <!-- right now doing -->
-        <section class="first-img">
-            <div class="imagesss">
-                <div class="img1">
-                    <img src="https://images.unsplash.com/photo-1496062031456-07b8f162a322?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aGVhcnQlMjBzaGFwZWQlMjByb3NlfGVufDB8fDB8fHww"
-                        alt="">
-
-                    <img src="https://www.gardenia.net/wp-content/uploads/2024/11/shutterstock_669619393.jpg" alt="">
-                </div>
-                <div class="img2">
-                    <img src="./image/photo10.jpg" alt="">
-                    <img src="https://images.pexels.com/photos/697259/pexels-photo-697259.jpeg?cs=srgb&dl=pexels-hieu-697259.jpg&fm=jpg"
-                        alt="">
-                </div>
-                <div class="img1">
-                    <img src="https://hips.hearstapps.com/hmg-prod/images/flower-frangipani-67ab6b7382454.jpg?crop=0.535xw:1.00xh;0.359xw,0&resize=980:*"
-                        alt="">
-                    <img src="https://hips.hearstapps.com/hmg-prod/images/gettyimages-1167560383-612x612-1668795431.jpg?crop=1.00xw:0.834xh;0,0.152xh&resize=980:*"
-                        alt="">
-                    <img
-                        src="https://c02.purpledshub.com/uploads/sites/40/2023/08/JI230816Cosmos220-6d9254f-edited-scaled.jpg?w=1029&webp=1">
-                    <img src="https://images.contentstack.io/v3/assets/bltcedd8dbd5891265b/blt5f18c2119ce26485/6668df65db90945e0caf9be6/beautiful-flowers-lotus.jpg?q=70&width=3840&auto=webp"
-                        alt="">
-                </div>
-            </div>
-<div class="clkimg"><button><a href="./image/gallery.html">Click for more images</a></button></div>
-
-        </section>
-
-        <!-- end -->
-        <section class="product-scroll" id="product1">
-            <div class="product-card">
-                <img src="./image/flower.jpg" alt="Candytuft">
-                <div class="prodinfo">
-                    <h3>Candytuft</h3>
-                    <span>Rs 1000</span>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img src="./image/img-1.png" alt="Tulip">
-                <div class="prodinfo">
-                    <h3>Tulip</h3>
-                    <span>Rs 1000</span>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img src="./image/flower2.png" alt="Lotus">
-                <div class="prodinfo">
-                    <h3>Lotus</h3>
-                    <span>Rs 1000</span>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img src="./image/flower3.jpg" alt="daisy">
-                <div class="prodinfo">
-                    <h3>Daisy</h3>
-                    <span>Rs 1000</span>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img src="./image/flower4.jpg" alt="Rose">
-                <div class="prodinfo">
-                    <h3>Rose</h3>
-                    <span>Rs 1000</span>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img src="./image/flower5.jpg" alt="Marigold">
-                <div class="prodinfo">
-                    <h3>Marigold</h3>
-                    <span>Rs 1000</span>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img src="./image/flower6.jpg" alt="Lily">
-                <div class="prodinfo">
-                    <h3>Lily</h3>
-                    <span>Rs 1000</span>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img src="./image/flower7.jpg" alt="Poppy">
-                <div class="prodinfo">
-                    <h3>Poppy</h3>
-                    <span> 1000</span>
-                </div>
-            </div>
-
-            <div class="product-card">
-                <img src="./image/flower8.jpg" alt="Hydrangea">
-                <div class="prodinfo">
-                    <h3>Hydrangea</h3>
-                    <span>Rs 1000</span>
-                </div>
-            </div>
-        </section>
-    </section>
-    <!-- product part end here -->
-    <!--icon part start-->
-    <section class="services" id="services">
-        <h2 class="heading"><span>Our Services</span></h2>
-        <section class="container-icon">
-            <div class="icon">
-                <img src="./image/icon-1.png">
-                <div class="info">
-                    <h3>Free delivery</h3>
-                    <span>on all orders</span>
-                </div>
-            </div>
-            <div class="icon">
-                <img src="./image/icon-2.png">
-                <div class="info">
-                    <h3>10 days return</h3>
-                    <span>Moneyback guarantee</span>
-                </div>
-
-            </div>
-            <div class="icon">
-                <img src="./image/icon-3.png">
-                <div class="info">
-                    <h3>Offer and give</h3>
-                    <span>on all orders</span>
-                </div>
-
-            </div>
-            <div class="icon">
-                <img src="./image/icon-4.png">
-                <div class="info">
-                    <h3>secure payments</h3>
-                    <span>protected by paypal</span>
-                </div>
-
-            </div>
-        </section>
-    </section>
-    <!--icon part end-->
-
-    <!--contact section start -->
-
-    <section id="contactsec">
-        <h2 class="heading"> <span>Contact Us</span></h2>
-        <div class="maa">
-            <div class="finds">
-                <div class="find-label"></div>
-                <div class="mwws">
-                    <span>Find Us</span>
-                </div>
-                <iframe
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114086.59784899883!2d87.18262568013988!3d26.673887531480307!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ef6c66e80fbfa9%3A0x38094d1a7c974283!2sItahari%2C%20Nepal!5e0!3m2!1sen!2sjp!4v1753781781894!5m2!1sen!2sjp"
-                    style="border:0; border-radius: 20px;" allowfullscreen="" loading="lazy"
-                    referrerpolicy="no-referrer-when-downgrade">
-                </iframe>
-
-            </div>
-
-            <div class="contact">
-                <p> Message Us</p>
-                <div class="name"><input type="text" placeholder="name"> </div>
-                <div class="email"><input type="email" placeholder="enter email"></div>
-                <div class="phone"><input type="tel" placeholder="enter phone number"></div>
-                <div class="area"><textarea placeholder="Your Message"></textarea></div>
-                <button type="submit">Submit</button>
-            </div>
-            <div class="hire">
-                <div class="mww">
-                    <span>Director</span>
-                </div>
-                <div class="logo-circle">
-                    <img src="./image/logoCircle.png" alt="logo">
-                </div>
-                <div class="paragraph">
-                    We're blooming with excitement to share that our brand-new flower shop is now open. let us help you
-                    say it with blooms!
-                </div>
-            </div>
-        </div>
-    </section>
-    <div id="imageModal" class="modal">
-        <span class="close">&times;</span>
-        <img class="modal-content" id="modalImage">
+        </footer>
     </div>
-    <section class="widget">
-        <h2>What Our Customers Say</h2>
-        <div class="testimonial-container">
-            <div class="testimonial">
-                <p>"Absolutely loved the flowers! They were fresh and beautifully arranged."</p>
-                <h4>- Aayusha R.</h4>
-            </div>
-            <div class="testimonial">
-                <p>"Great service and fast delivery. The quality is top-notch!"</p>
-                <h4>- Nabin T.</h4>
-            </div>
-            <div class="testimonial">
-                <p>"I ordered for my mom's birthday, and she was thrilled. Highly recommended!"</p>
-                <h4>- Kritika M.</h4>
-            </div>
+
+    <div class="image-modal" id="imageModal" aria-hidden="true" role="dialog" aria-label="Product image preview">
+        <button class="modal-close" type="button" aria-label="Close preview">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="modal-frame">
+            <img id="modalImage" src="" alt="">
+            <p id="modalCaption"></p>
         </div>
-    </section>
+    </div>
 
-
-
-
+    <script src="script.js" defer></script>
 </body>
-<script>
-    const modal = document.getElementById("imageModal");
-    const modalImg = document.getElementById("modalImage");
-    const closeBtn = document.querySelector(".close");
-
-
-    document.querySelectorAll(".first-img img, #product1 img").forEach(img => {
-        img.addEventListener("click", () => {
-            modal.style.display = "block";
-            modalImg.src = img.src;
-        });
-    });
-
-    closeBtn.addEventListener("click", () => {
-        modal.style.display = "none";
-    });
-
-    modal.addEventListener("click", (e) => {
-        if (e.target === modal) {
-            modal.style.display = "none";
-        }
-    });
-</script>
-
 </html>
